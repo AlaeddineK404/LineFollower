@@ -15,7 +15,7 @@ h-bridge: TB6612FNG
 
 sensors: QTR-8A 
 
-batteries: 2x 18650
+batteries: 2x 18650 LiPo
 
 wireless communication: HC-05 clone
 
