@@ -14,5 +14,6 @@
 |9	  |Wielen	           |PLA/TPU                        |Printed    |€ 0   	  |1	   |€ 0      |
 |     |                  |                               |           |   |Totaal prijs:|€ 51,44  |
 <br />
-## Opmerkingen
+Opmerkingen
 <br />
+Een aantal van de componenten had ik al liggen van vorige projecten. Toch heb ik de aankoopprijs toegevoegd voor de volledigheid. Waar mogelijk werden de componenten bij Amazon besteld voor een snelle levering, maar ze kunnen natuurlijk ook tegen een lagere prijs via AliExpress worden aangeschaft. Omdat ik een kleine 3D-printer ter beschikking had, werden de wielen en het chassis zelf geprint.
