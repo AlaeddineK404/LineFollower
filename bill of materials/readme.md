@@ -12,7 +12,8 @@
 |7	  |Batterij	         |Samsung INR18650-25R 3,7 V              |Nieuw      |€ 6,75    |2	   |€ 13,5   |
 |8	  |Frame	           |PLA	                           |Printed     |€ 0	  |1	   |€ 0   |
 |9	  |Wielen	           |PLA/TPU                        |Printed    |€ 0   	  |1	   |€ 0      |
-|     |                  |                               |           |   |Totaal prijs:|€ 51,44  |
+|10	  |Caster Ball	           |Swivel Wheel                      |Nieuw    |€ 2,10   	  |1	   |€ 2,10      |
+|     |                  |                               |           |   |Totaal prijs:|€ 53,54  |
 <br />
 Opmerkingen
 <br />
