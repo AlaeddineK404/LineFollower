@@ -22,4 +22,4 @@ Aansluitschema (Arduino Nano → QTR-8A)
 Aangezien we werken met de QTR-8A-sensor van Pololu, kunnen we gebruikmaken van de kant-en-klare Arduino-bibliotheek. Deze bibliotheek zet de meetwaarden automatisch om en normaliseert ze. Het kalibreren van de sensoren kan eenvoudig gebeuren met behulp van de ingebouwde kalibratiefunctie.
 
 Het bijgeleverde voorbeeldbestand maakt het mogelijk om de sensorwaarden uit te lezen na het uitvoeren van een kalibratie. We gebruiken dit om een donkere lijn op een stuk papier te detecteren.
-Opmerking: De QTR-8A kan werken met 3V3 of 5V door een jumper te verwijderen.
+<br>Opmerking: De QTR-8A kan werken met 3V3 of 5V door een jumper te verwijderen.
