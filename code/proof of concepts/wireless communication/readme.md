@@ -20,3 +20,5 @@ Omdat we de hardwarematige Serial-interface gebruiken, delen de Bluetooth-module
 6. Open Serial Bluetooth Terminal op je smartphone.
 
 7. Maak verbinding met de HC-05.
+
+De simpele arduino sketch laat toe om de ingebouwde LED aan en uit te zetten met commando's 0 en 1 via de bluetooth app. ook komen er berichten binnen van de arduino indien de verzending gelukt is.
