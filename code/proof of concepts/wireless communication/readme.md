@@ -5,7 +5,7 @@ minimale hard- en software waarmee aangetoond wordt dat duplex kan gecommuniceer
 Door de Enable pinnen hoog te zetten is het mogelijk de instellingen van de HC05 te bekijken en aan te passen met de AT commando's
 Ik liet deze instellingen ongewijzigt. Standaard staat de baudrate op 38400, dit moet dan ook zo in de code staan.
 ### opmerkingen
-
+Omdat we de hardwarematige Serial-interface gebruiken, delen de Bluetooth-module en de USB-verbinding met de computer dezelfde RX- en TX-pinnen. Hierdoor kan je niet tegelijkertijd de Bluetooth-verbinding en de Serial Monitor betrouwbaar gebruiken voor tweerichtingscommunicatie.
 ### gebruiksaanwijzing
 1. Upload de code naar de Arduino Nano.
 
