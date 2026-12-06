@@ -1,7 +1,8 @@
 # start/stop interrupt proof of concept
 minimale hard- en software die de correcte werking van een start/stop drukknop aantoont, gebruik makend van een hardware interrupt
 
-Werking
+## Werking
+
 Bij het indrukken van de drukknop wordt een hardware-interrupt gegenereerd op pin D2.
 
 De interrupt service routine (ISR) zet de variabele buttonPressed op true.
