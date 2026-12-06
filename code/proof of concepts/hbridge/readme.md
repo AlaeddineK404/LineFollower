@@ -18,5 +18,5 @@ Aansluitschema (Arduino Nano → TB6612FNG)
 |GND	  |BATT-	         |
 |VM	  |BATT+         |
 
-Met deze eenvoudige Arduino-sketch testen we de werking van de motordriver door beide motoren aan te sturen en hun snelheid te variëren tussen 0 en 255 (PWM).
+Met deze eenvoudige Arduino-sketch testen we de werking van de motordriver door beide motoren aan te sturen en hun snelheid te variëren tussen 0 en 255 (PWM). <br>
 Opmerking: Aangezien de motoren gespiegeld gemonteerd zijn in de linefollower, moeten ze in tegengestelde richtingen draaien. Dit kan zowel in de code als door de bedrading van één van de motoren om te wisselen.
