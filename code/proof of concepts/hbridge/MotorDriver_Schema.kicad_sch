@@ -1930,6 +1930,18 @@
 			(embedded_fonts no)
 		)
 	)
+	(junction
+		(at 114.3 127)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "28f74f99-cab3-482c-a05b-39dee97342ae")
+	)
+	(junction
+		(at 114.3 69.85)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "a4f4eb99-3f65-489a-b538-7e4af457188c")
+	)
 	(wire
 		(pts
 			(xy 153.67 95.25) (xy 153.67 97.79)
@@ -1942,7 +1954,7 @@
 	)
 	(wire
 		(pts
-			(xy 116.84 68.58) (xy 116.84 72.39)
+			(xy 114.3 68.58) (xy 114.3 69.85)
 		)
 		(stroke
 			(width 0)
@@ -1982,6 +1994,36 @@
 	)
 	(wire
 		(pts
+			(xy 114.3 127) (xy 116.84 127)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "29262e0c-044f-489c-8312-45e08ed5e50d")
+	)
+	(wire
+		(pts
+			(xy 114.3 69.85) (xy 114.3 72.39)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5162ada6-9825-4a27-9509-c08c5730fd2a")
+	)
+	(wire
+		(pts
+			(xy 116.84 69.85) (xy 116.84 72.39)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "545b385a-2019-41c1-b949-cddef213783f")
+	)
+	(wire
+		(pts
 			(xy 134.62 92.71) (xy 160.02 92.71)
 		)
 		(stroke
@@ -2002,13 +2044,23 @@
 	)
 	(wire
 		(pts
-			(xy 116.84 123.19) (xy 116.84 128.27)
+			(xy 114.3 127) (xy 114.3 128.27)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
 		(uuid "6e60740e-d405-49b4-83a4-108811429b59")
+	)
+	(wire
+		(pts
+			(xy 111.76 127) (xy 114.3 127)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "75f30197-a19d-4787-806f-eb4d9fc55d9d")
 	)
 	(wire
 		(pts
@@ -2052,6 +2104,16 @@
 	)
 	(wire
 		(pts
+			(xy 111.76 123.19) (xy 111.76 127)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "99f65eda-0338-43d2-ac9f-5374aec0e7d5")
+	)
+	(wire
+		(pts
 			(xy 134.62 105.41) (xy 160.02 105.41)
 		)
 		(stroke
@@ -2069,6 +2131,16 @@
 			(type default)
 		)
 		(uuid "a4f2afe0-8119-46fa-9ae0-1bd8d7f490c3")
+	)
+	(wire
+		(pts
+			(xy 175.26 125.73) (xy 175.26 127)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ad641eb7-b942-439a-89e2-c3bda006255f")
 	)
 	(wire
 		(pts
@@ -2102,6 +2174,16 @@
 	)
 	(wire
 		(pts
+			(xy 114.3 69.85) (xy 116.84 69.85)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "bd189a78-e4f4-4b63-af51-6919d14f60ae")
+	)
+	(wire
+		(pts
 			(xy 104.14 105.41) (xy 102.87 105.41)
 		)
 		(stroke
@@ -2122,6 +2204,26 @@
 	)
 	(wire
 		(pts
+			(xy 116.84 127) (xy 116.84 123.19)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d2facb8f-0f41-4c0a-8b2a-a944f6aa0749")
+	)
+	(wire
+		(pts
+			(xy 111.76 72.39) (xy 111.76 69.85)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d501c13d-78f9-4ca8-aadf-143443c50632")
+	)
+	(wire
+		(pts
 			(xy 87.63 100.33) (xy 104.14 100.33)
 		)
 		(stroke
@@ -2139,6 +2241,16 @@
 			(type default)
 		)
 		(uuid "daa8bb08-927b-45d9-9b76-d46dbc5c8339")
+	)
+	(wire
+		(pts
+			(xy 111.76 69.85) (xy 114.3 69.85)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "dc07bf9c-e2e8-41eb-bf9d-07ba3d0e134b")
 	)
 	(wire
 		(pts
@@ -2172,7 +2284,7 @@
 	)
 	(symbol
 		(lib_id "power:+BATT")
-		(at 116.84 68.58 0)
+		(at 114.3 68.58 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -2181,7 +2293,7 @@
 		(fields_autoplaced yes)
 		(uuid "0266dd94-4879-4ac5-93ad-a55fcfe8054c")
 		(property "Reference" "#PWR011"
-			(at 116.84 72.39 0)
+			(at 114.3 72.39 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2190,7 +2302,7 @@
 			)
 		)
 		(property "Value" "+BATT"
-			(at 116.84 63.5 0)
+			(at 114.3 63.5 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2198,7 +2310,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 116.84 68.58 0)
+			(at 114.3 68.58 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2207,7 +2319,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 116.84 68.58 0)
+			(at 114.3 68.58 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2216,7 +2328,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"+BATT\""
-			(at 116.84 68.58 0)
+			(at 114.3 68.58 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2863,7 +2975,7 @@
 	)
 	(symbol
 		(lib_id "power:-BATT")
-		(at 116.84 128.27 0)
+		(at 114.3 128.27 0)
 		(mirror x)
 		(unit 1)
 		(exclude_from_sim no)
@@ -2873,7 +2985,7 @@
 		(fields_autoplaced yes)
 		(uuid "a02aec4d-f468-41fe-b729-e5a064f828e7")
 		(property "Reference" "#PWR013"
-			(at 116.84 124.46 0)
+			(at 114.3 124.46 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2882,7 +2994,7 @@
 			)
 		)
 		(property "Value" "-BATT"
-			(at 116.84 133.35 0)
+			(at 114.3 133.35 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2890,7 +3002,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 116.84 128.27 0)
+			(at 114.3 128.27 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2899,7 +3011,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 116.84 128.27 0)
+			(at 114.3 128.27 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2908,7 +3020,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"-BATT\""
-			(at 116.84 128.27 0)
+			(at 114.3 128.27 0)
 			(effects
 				(font
 					(size 1.27 1.27)
