@@ -18,4 +18,4 @@ Aansluitschema (Arduino Nano → TB6612FNG)
 |GND	  |BATT-	         |
 |VM	  |BATT+         |
 
-
+Met deze simpele arduino sketch testen we de werking van de motor driver door beide motors aan te zetten en de snelheid te varieren tussen 0 en 255.
