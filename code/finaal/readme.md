@@ -8,6 +8,6 @@ Running: de robot volgt de lijn.
 
 Calibration: de robot voert een kalibratie van de sensoren uit.
 
-De besturing van de robot gebeurt volledig via Bluetooth-commando's die vanaf een smartphone worden verstuurd. Elk commando bestaat uit één letter en maakt het mogelijk om van state te veranderen of de PID-waarden te verhogen en te verlagen.
+De besturing van de robot gebeurt volledig via Bluetooth-commando's die vanaf een smartphone worden verstuurd. Elk commando bestaat uit één letter en maakt het mogelijk om van state te veranderen of de PID-waarden te verhogen en te verlagen. De commando's zijn terug te vinden in de handleiding.
 
 Opmerking: Aangezien ik ervoor gekozen heb om Bluetooth-hardware te gebruiken via de seriële interface (RX- en TX-pinnen) van de Arduino, moeten deze pinnen tijdelijk losgekoppeld worden tijdens het uploaden van de code.
