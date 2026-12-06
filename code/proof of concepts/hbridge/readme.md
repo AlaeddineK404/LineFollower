@@ -6,13 +6,13 @@ Aansluitschema (Arduino Nano → TB6612FNG)
 
 |TB6612FNG pin  |Arduino Nano pin            |
 |-----|------------------|
-|PWMA    |Microcontroller	 |
-|PWMB	  |Sensoren	         |
-|AIN1	  |H-brug	           |
-|AIN2|Bluetooth module	 |
-|BIN1	  |Motoren	         |
-|BIN2	  |Motoren	         |
-|STBY	  |Motoren	         |
+|PWMA    |D3	 |
+|PWMB	  |D5	         |
+|AIN1	  |D6          |
+|AIN2|D7 |
+|BIN1	  |D8        |
+|BIN2	  |D9         |
+|STBY	  |5V	         |
 |VCC	  |5V	         |
 |GND	  |GND	         |
 |GND	  |BATT-	         |
