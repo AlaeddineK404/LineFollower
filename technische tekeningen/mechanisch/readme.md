@@ -1,1 +1,1 @@
-
+Het chassis en de wielen van de linefollower werden 3D-geprint. Het chassis is vervaardigd uit PLA. De wielen bestaan uit een binnenkern van PLA en een buitenlaag van TPU, die zorgt voor een betere grip op de ondergrond. Volgende versies van het chassis kon ik niet uploaden wegens bestandsgrootte.
