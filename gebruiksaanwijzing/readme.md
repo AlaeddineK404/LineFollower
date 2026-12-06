@@ -2,8 +2,6 @@
 
 ## 1. Voeding van de robot
 
-2 Tank 18650 Battery Holder Case Double Price in Bangladesh
-
 De robot wordt gevoed door twee oplaadbare 18650-batterijen in een batterijhouder. De batterijen kunnen uit de houder gehaald en met een geschikte lader opgeladen worden.
 
 Er is geen aan-uitschakelaar aanwezig. Daarom moeten de voedingsdraden handmatig aangesloten worden:
@@ -59,8 +57,6 @@ De beginwaarden van de regelparameters zijn:
 Na het aanpassen van KP of KD worden de nieuwe waarden via Bluetooth weergegeven. Ook de nieuwe snelheid wordt telkens meegedeeld.
 
 ## 5. Kalibratie van de sensoren
-
-Pololu QTR-8RC Reflectance Sensor Array - Robot Gear Australia
 
 Voordat de robot een lijn kan volgen, moeten de acht QTR-sensoren gekalibreerd worden.
 
