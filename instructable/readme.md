@@ -41,6 +41,7 @@ Zodra het 3D-geprinte frame klaar is, kun je beginnen met de montage van de robo
 6. Monteer het kogelscharnierwiel (caster ball) aan de voorkant van het frame.
 
 Gebruik een M3-moer om de hoogte van het voorste kogelscharnierwiel aan te passen. Stel de hoogte zo af dat de sensor zich ongeveer 3 mm boven de vloer bevindt. Deze afstand is belangrijk voor een correcte detectie van de lijn.
+Opmerking: een aantal van de componenten zijn bevestigd met dubbelzijdige plakband en andere zoals de motoren schuiven in de chassis en zitten vast door wrijving, de toleranties kunnen afwijken door het gebruikte filament of de 3D printer zelf. Als de motoren te los zitten kan eventueel lijm gebruikt worden, dit is enkel om de speling we te werken.
 
 ### Stap 6 – Arduino programmeren
 
