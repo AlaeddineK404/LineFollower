@@ -57,7 +57,7 @@ Deze aansluitingen worden tijdens het programmeren tijdelijk losgekoppeld om com
 
 Sluit de batterijhouder aan op de voedingsrails van het breadboard.
 
-Controleer vóór het inschakelen of de polariteit correct is en of alle voedingsaansluitingen overeenkomen met het bedradingsschema.
+Controleer eerst of de polariteit correct is en of alle voedingsaansluitingen overeenkomen met het schema.
 
 ### Stap 8 – Bluetooth-verbinding instellen
 
