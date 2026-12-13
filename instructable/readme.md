@@ -14,7 +14,7 @@ Het ontwerp is zo gemaakt dat er zo weinig mogelijk soldeerwerk nodig is. Toch m
 
 Controleer na het solderen of alle verbindingen stevig vastzitten en of er geen kortsluitingen zijn.
 
-### Stap 3 – Het robotframe 3D-printen
+### Stap 3 – Het chassis en wielen 3D-printen
 
 Print het robotframe met behulp van de meegeleverde STL-bestanden. Gebruik de aanbevolen printinstellingen om ervoor te zorgen dat alle onderdelen correct passen en voldoende stevig zijn.
 
@@ -27,6 +27,7 @@ Terwijl het robotframe wordt geprint, kun je alvast de elektronica voorbereiden.
 - Controleer zorgvuldig of alle aansluitingen overeenkomen met het schema.
 
 Door de elektronica vooraf op het breadboard te monteren, kun je de bedrading voorbereiden terwijl de 3D-printer bezig is.
+Opmerking: enkel de Arduino and motor driver zitten op de breadbord, de andere componenten zijn op de chassis gemonteerd.
 
 ### Stap 5 – Mechanische montage
 
